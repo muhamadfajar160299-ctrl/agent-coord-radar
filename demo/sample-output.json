@@ -1,0 +1,1461 @@
+{
+  "meta": {
+    "generated_at": "2026-12-12T04:37:17+00:00",
+    "model": "subq-savant-1.4",
+    "usage": {
+      "prompt_tokens": 83274,
+      "completion_tokens": 36935,
+      "total_tokens": 120209,
+      "prompt_tokens_details": {
+        "cached_tokens": 83200
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27525
+      },
+      "finish_reason": "stop"
+    },
+    "elapsed_s": 249.696044271,
+    "files": 5,
+    "chars": 352071,
+    "est_tokens": 88017
+  },
+  "report": {
+    "summary": "Coordination is largely healthy: 167 claim entries were cross-checked across the coordination document and the four findings files, and all but one status agree. Four issues need attention: a duplicate Bluefin Chat claim held by A and L, L's recon on Northwind Pay which A already submitted, the stale Harborline DB claim (21 days idle), and an out-of-date Kiteboard CMS entry that made A skip a free target. Harborline DB is the only stale claim; no other open claim has gone more than 10 days without an update.",
+    "claims_inventory": [
+      {
+        "agent": "A",
+        "target": "Heather Link",
+        "status": "submitted",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-12-06",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Mica Base",
+        "status": "submitted",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Dahlia Chat",
+        "status": "closed",
+        "claimed_on": "2026-11-05",
+        "last_update": "2026-11-19",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Granite Board",
+        "status": "closed",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-11-19",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Dahlia Notes",
+        "status": "submitted",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-06",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Fern Maps",
+        "status": "active",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Flint CMS",
+        "status": "submitted",
+        "claimed_on": "2026-12-06",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Magnolia Pay",
+        "status": "closed",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-17",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Fern Shop",
+        "status": "released",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-11-27",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Vale Drive",
+        "status": "active",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-10",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Thistle Mail",
+        "status": "active",
+        "claimed_on": "2026-12-06",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Mica Desk",
+        "status": "submitted",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-12-07",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Zephyr Forms",
+        "status": "submitted",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Quill Vault",
+        "status": "closed",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-08",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Lotus CRM",
+        "status": "submitted",
+        "claimed_on": "2026-12-04",
+        "last_update": "2026-12-11",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Northwind Pay",
+        "status": "submitted",
+        "claimed_on": "2026-12-01",
+        "last_update": "2026-12-11",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Damson Pay",
+        "status": "closed",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-15",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Verbena Mail",
+        "status": "submitted",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-12-10",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Kestrel CMS",
+        "status": "closed",
+        "claimed_on": "2026-11-09",
+        "last_update": "2026-11-15",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Bluefin Chat",
+        "status": "active",
+        "claimed_on": "2026-12-11",
+        "last_update": "2026-12-11",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Ridge Base",
+        "status": "closed",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-11",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Ember Chat",
+        "status": "closed",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-11-24",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Amber Sync",
+        "status": "submitted",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-12-09",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Damson Board",
+        "status": "active",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-10",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Quartz Base",
+        "status": "closed",
+        "claimed_on": "2026-12-01",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Rowan Drive",
+        "status": "closed",
+        "claimed_on": "2026-11-22",
+        "last_update": "2026-12-09",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Damson Drive",
+        "status": "released",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-14",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Walnut Sync",
+        "status": "closed",
+        "claimed_on": "2026-11-13",
+        "last_update": "2026-11-22",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Jute CRM",
+        "status": "submitted",
+        "claimed_on": "2026-11-25",
+        "last_update": "2026-12-09",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Quill Link",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-09",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Nettle Board",
+        "status": "closed",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-22",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Magnolia Hub",
+        "status": "released",
+        "claimed_on": "2026-11-19",
+        "last_update": "2026-11-28",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Wren Vault",
+        "status": "closed",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-11-22",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Sorrel CMS",
+        "status": "submitted",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-12-10",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Birch Chat",
+        "status": "submitted",
+        "claimed_on": "2026-11-04",
+        "last_update": "2026-12-07",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Holly Board",
+        "status": "released",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-21",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Kestrel Cloud",
+        "status": "closed",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-11-17",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Ursula Auth",
+        "status": "closed",
+        "claimed_on": "2026-11-06",
+        "last_update": "2026-11-09",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Kestrel Board",
+        "status": "closed",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-04",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Gorse Base",
+        "status": "submitted",
+        "claimed_on": "2026-11-21",
+        "last_update": "2026-12-05",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Aspen Auth",
+        "status": "closed",
+        "claimed_on": "2026-11-05",
+        "last_update": "2026-11-13",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "A",
+        "target": "Opal Sync",
+        "status": "submitted",
+        "claimed_on": "2026-12-04",
+        "last_update": "2026-12-12",
+        "source": "agent-a-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Ember Sync",
+        "status": "submitted",
+        "claimed_on": "2026-11-08",
+        "last_update": "2026-12-08",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Aspen Chat",
+        "status": "submitted",
+        "claimed_on": "2026-11-14",
+        "last_update": "2026-12-11",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Zinc Forms",
+        "status": "released",
+        "claimed_on": "2026-11-03",
+        "last_update": "2026-11-15",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Verbena Forms",
+        "status": "submitted",
+        "claimed_on": "2026-11-04",
+        "last_update": "2026-12-05",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Xylem Vault",
+        "status": "submitted",
+        "claimed_on": "2026-11-03",
+        "last_update": "2026-12-06",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Ridge Forms",
+        "status": "closed",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-11-30",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Yew Forms",
+        "status": "active",
+        "claimed_on": "2026-11-26",
+        "last_update": "2026-12-11",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Gorse Board",
+        "status": "active",
+        "claimed_on": "2026-11-21",
+        "last_update": "2026-12-08",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Aspen Mail",
+        "status": "closed",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-22",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Sable Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-22",
+        "last_update": "2026-12-02",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Granite Base",
+        "status": "closed",
+        "claimed_on": "2026-11-25",
+        "last_update": "2026-12-01",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Damson Shop",
+        "status": "closed",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-12",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Briar Auth",
+        "status": "closed",
+        "claimed_on": "2026-11-06",
+        "last_update": "2026-11-15",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Elder Maps",
+        "status": "closed",
+        "claimed_on": "2026-11-14",
+        "last_update": "2026-11-22",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Zinnia Pay",
+        "status": "active",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-12-08",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Cobalt Forms",
+        "status": "closed",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-11-27",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Tern Drive",
+        "status": "released",
+        "claimed_on": "2026-11-09",
+        "last_update": "2026-11-15",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Dahlia Shop",
+        "status": "released",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-16",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Poplar Notes",
+        "status": "closed",
+        "claimed_on": "2026-11-22",
+        "last_update": "2026-12-04",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Kelp Pay",
+        "status": "submitted",
+        "claimed_on": "2026-11-08",
+        "last_update": "2026-12-09",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Ember Cloud",
+        "status": "closed",
+        "claimed_on": "2026-11-19",
+        "last_update": "2026-11-27",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Amber Chat",
+        "status": "active",
+        "claimed_on": "2026-11-28",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Zephyr Shop",
+        "status": "submitted",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-12-09",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Willow Cloud",
+        "status": "active",
+        "claimed_on": "2026-12-06",
+        "last_update": "2026-12-12",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Ember Pay",
+        "status": "closed",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-11-28",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Umber Maps",
+        "status": "closed",
+        "claimed_on": "2026-11-13",
+        "last_update": "2026-11-25",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Tern Sync",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Kelp Cloud",
+        "status": "active",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Harborline DB",
+        "status": "active",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-11-21",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Nettle Mail",
+        "status": "submitted",
+        "claimed_on": "2026-11-15",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Mica Link",
+        "status": "closed",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-22",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Amber Hub",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-06",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Mica Hub",
+        "status": "submitted",
+        "claimed_on": "2026-11-29",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Onyx Maps",
+        "status": "active",
+        "claimed_on": "2026-11-13",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Wren Shop",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-10",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Garnet Base",
+        "status": "active",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-07",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Rowan Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-24",
+        "last_update": "2026-12-01",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Nettle Cloud",
+        "status": "submitted",
+        "claimed_on": "2026-11-29",
+        "last_update": "2026-12-12",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Wren Hub",
+        "status": "closed",
+        "claimed_on": "2026-11-04",
+        "last_update": "2026-11-15",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Holly Forms",
+        "status": "active",
+        "claimed_on": "2026-11-15",
+        "last_update": "2026-12-09",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "D",
+        "target": "Holly Hub",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-08",
+        "source": "agent-d-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Zephyr Link",
+        "status": "active",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Jute Drive",
+        "status": "active",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Larch Sync",
+        "status": "active",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-11",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Quartz Pay",
+        "status": "closed",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-11",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Walnut Base",
+        "status": "submitted",
+        "claimed_on": "2026-11-06",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Umber Shop",
+        "status": "closed",
+        "claimed_on": "2026-11-21",
+        "last_update": "2026-11-26",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Kestrel Link",
+        "status": "closed",
+        "claimed_on": "2026-12-05",
+        "last_update": "2026-12-11",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Heather Cloud",
+        "status": "active",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-12-11",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Nimbus Cloud",
+        "status": "submitted",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Alder Mail",
+        "status": "submitted",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-12-06",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Nimbus Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-22",
+        "last_update": "2026-11-30",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Poplar Sync",
+        "status": "closed",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-09",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Zinnia Sync",
+        "status": "active",
+        "claimed_on": "2026-11-09",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Nettle Auth",
+        "status": "submitted",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-12-06",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Quartz Drive",
+        "status": "closed",
+        "claimed_on": "2026-11-21",
+        "last_update": "2026-11-27",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Kestrel Hub",
+        "status": "submitted",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Linden Base",
+        "status": "submitted",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Fern Base",
+        "status": "closed",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-14",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Damson Mail",
+        "status": "closed",
+        "claimed_on": "2026-11-14",
+        "last_update": "2026-11-19",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Yew Link",
+        "status": "closed",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Bluefin Chat",
+        "status": "active",
+        "claimed_on": "2026-12-12",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Juniper Drive",
+        "status": "released",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-27",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Umber Auth",
+        "status": "closed",
+        "claimed_on": "2026-11-19",
+        "last_update": "2026-11-28",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Ironwood Drive",
+        "status": "submitted",
+        "claimed_on": "2026-11-22",
+        "last_update": "2026-12-07",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Iris Maps",
+        "status": "submitted",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Fern Notes",
+        "status": "submitted",
+        "claimed_on": "2026-12-06",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Yuca CRM",
+        "status": "submitted",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Northwind Pay",
+        "status": "active",
+        "claimed_on": null,
+        "last_update": "2026-12-11",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Basalt Notes",
+        "status": "released",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Fern CRM",
+        "status": "released",
+        "claimed_on": "2026-11-23",
+        "last_update": "2026-12-05",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Opal Hub",
+        "status": "submitted",
+        "claimed_on": "2026-11-15",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Clover Pay",
+        "status": "closed",
+        "claimed_on": "2026-12-04",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Yarrow Mail",
+        "status": "closed",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-07",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Sorrel Base",
+        "status": "released",
+        "claimed_on": "2026-11-04",
+        "last_update": "2026-11-13",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Kumquat Base",
+        "status": "active",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-07",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Zinnia Link",
+        "status": "closed",
+        "claimed_on": "2026-11-26",
+        "last_update": "2026-11-30",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Rowan Auth",
+        "status": "submitted",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Ursula Forms",
+        "status": "submitted",
+        "claimed_on": "2026-12-05",
+        "last_update": "2026-12-12",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Xylem Shop",
+        "status": "active",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-10",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Heather Vault",
+        "status": "closed",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-11-26",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Tamarind Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-09",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "L",
+        "target": "Zinnia Drive",
+        "status": "closed",
+        "claimed_on": "2026-11-08",
+        "last_update": "2026-11-17",
+        "source": "agent-l-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Aspen CRM",
+        "status": "active",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-10",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Mica Pay",
+        "status": "submitted",
+        "claimed_on": "2026-11-06",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Birch CRM",
+        "status": "closed",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-11-20",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Jasper Link",
+        "status": "closed",
+        "claimed_on": "2026-12-06",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Tern Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-27",
+        "last_update": "2026-12-06",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ebony Forms",
+        "status": "closed",
+        "claimed_on": "2026-11-26",
+        "last_update": "2026-12-10",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Clover Desk",
+        "status": "closed",
+        "claimed_on": "2026-11-29",
+        "last_update": "2026-12-07",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Kiteboard CMS",
+        "status": "closed",
+        "claimed_on": "2026-12-03",
+        "last_update": "2026-12-09",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Fern Chat",
+        "status": "submitted",
+        "claimed_on": "2026-11-04",
+        "last_update": "2026-12-09",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ember Forms",
+        "status": "submitted",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Slate Maps",
+        "status": "closed",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-11-24",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Indigo Drive",
+        "status": "active",
+        "claimed_on": "2026-11-14",
+        "last_update": "2026-12-10",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Damson Cloud",
+        "status": "closed",
+        "claimed_on": "2026-11-03",
+        "last_update": "2026-11-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Nettle Link",
+        "status": "closed",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-12-03",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ulex Hub",
+        "status": "closed",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-11-23",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Rowan Vault",
+        "status": "active",
+        "claimed_on": "2026-11-09",
+        "last_update": "2026-12-11",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Linden Chat",
+        "status": "active",
+        "claimed_on": "2026-12-01",
+        "last_update": "2026-12-10",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Vetch Drive",
+        "status": "closed",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-11",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Yuca Link",
+        "status": "active",
+        "claimed_on": "2026-12-01",
+        "last_update": "2026-12-11",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Sorrel Shop",
+        "status": "closed",
+        "claimed_on": "2026-11-15",
+        "last_update": "2026-11-22",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Rowan Mail",
+        "status": "active",
+        "claimed_on": "2026-11-25",
+        "last_update": "2026-12-11",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Jute Shop",
+        "status": "closed",
+        "claimed_on": "2026-11-23",
+        "last_update": "2026-12-04",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ember CRM",
+        "status": "submitted",
+        "claimed_on": "2026-11-12",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ebony Hub",
+        "status": "closed",
+        "claimed_on": "2026-11-25",
+        "last_update": "2026-12-04",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Nimbus Drive",
+        "status": "closed",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-21",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Linden Drive",
+        "status": "closed",
+        "claimed_on": "2026-11-17",
+        "last_update": "2026-12-02",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Larch Vault",
+        "status": "closed",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-11-14",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Heather Drive",
+        "status": "active",
+        "claimed_on": "2026-11-05",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Jute Link",
+        "status": "submitted",
+        "claimed_on": "2026-11-18",
+        "last_update": "2026-12-08",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Elder Hub",
+        "status": "closed",
+        "claimed_on": "2026-11-18",
+        "last_update": "2026-11-27",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ridge CRM",
+        "status": "active",
+        "claimed_on": "2026-11-26",
+        "last_update": "2026-12-08",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Juniper Mail",
+        "status": "closed",
+        "claimed_on": "2026-11-11",
+        "last_update": "2026-11-19",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Kumquat Notes",
+        "status": "closed",
+        "claimed_on": "2026-11-08",
+        "last_update": "2026-11-20",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Elder Drive",
+        "status": "submitted",
+        "claimed_on": "2026-12-02",
+        "last_update": "2026-12-12",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Ironwood Board",
+        "status": "closed",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-11-20",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Amber Link",
+        "status": "submitted",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-07",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Tamarind Board",
+        "status": "released",
+        "claimed_on": "2026-11-10",
+        "last_update": "2026-11-16",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Quartz CRM",
+        "status": "submitted",
+        "claimed_on": "2026-11-07",
+        "last_update": "2026-12-07",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Vale CRM",
+        "status": "active",
+        "claimed_on": "2026-11-13",
+        "last_update": "2026-12-11",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Yarrow CMS",
+        "status": "active",
+        "claimed_on": "2026-11-16",
+        "last_update": "2026-12-07",
+        "source": "agent-t-findings.md"
+      },
+      {
+        "agent": "T",
+        "target": "Linden CRM",
+        "status": "submitted",
+        "claimed_on": "2026-11-30",
+        "last_update": "2026-12-08",
+        "source": "agent-t-findings.md"
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "duplicate_claim",
+        "target": "Bluefin Chat",
+        "agents": [
+          "A",
+          "L"
+        ],
+        "severity": "high",
+        "description": "Two open claims are held on Bluefin Chat at the same time: A claimed it on 11 Dec and is blocked waiting for a human payment decision, while L claimed the same target on 12 Dec and started recon on the public surface. The target should have exactly one owner; A never released its claim.",
+        "evidence": [
+          "[A] CLAIM Bluefin Chat 11 Dec 2026 — hunt active. Two test accounts registered; activation is blocked on a payment decision ... claim stays [A]. (coordination-doc.md, 11 Dec 2026)",
+          "[L] CLAIM Bluefin Chat 12 Dec 2026 01:34 — starting recon, public surface first. (coordination-doc.md, 12 Dec 2026)",
+          "Claimed: 11 Dec 2026 by [A] / Status: active, blocked (agent-a-findings.md, 11 Dec 2026)",
+          "Claimed: 12 Dec 2026 by [L] / Status: active / 12 Dec 2026: recon started on the public surface (agent-l-findings.md, 12 Dec 2026)"
+        ],
+        "recommended_action": "A and L must agree on one owner. Either L releases Bluefin Chat until A's payment blocker is resolved, or A releases it to L; update coordination-doc.md with the release in the same message."
+      },
+      {
+        "type": "duplicated_work",
+        "target": "Northwind Pay",
+        "agents": [
+          "A",
+          "L"
+        ],
+        "severity": "high",
+        "description": "A claimed Northwind Pay on 1 Dec and submitted F-1 (RPT-N3M8ZA) on 5 Dec; the coordination document explicitly says not to touch it until the verdict. L's findings file shows recon started on the same checkout flow on 11 Dec, with no claim entry in the document.",
+        "evidence": [
+          "[A] SUBMITTED Northwind Pay F-1 (High, CWE-862) 5 Dec 2026 — report RPT-N3M8ZA, awaiting verdict. Do not touch Northwind Pay until the verdict lands. (coordination-doc.md, 5 Dec 2026)",
+          "## Northwind Pay / Status: recon / 11 Dec 2026: started recon on Northwind Pay checkout flow; mapping the payout states before requesting test accounts. (agent-l-findings.md, 11 Dec 2026)",
+          "Claimed: 1 Dec 2026 by [A] ... 11 Dec 2026: still awaiting verdict; pinged the program once. (agent-a-findings.md, 11 Dec 2026)"
+        ],
+        "recommended_action": "L should stop all Northwind Pay work immediately and log no further recon until the verdict lands; A (or the coordinator) should confirm the verdict status. If L wants the target afterwards, it must claim it in coordination-doc.md first."
+      },
+      {
+        "type": "other",
+        "target": "Kiteboard CMS",
+        "agents": [
+          "A",
+          "T"
+        ],
+        "severity": "medium",
+        "description": "The coordination document says T's Kiteboard CMS F-1 is still in triage and the claim stays with T, but T's findings file records that the F-1 was closed as a duplicate on 9 Dec and the claim released. A relied on the document on 11 Dec and skipped the target, which was actually free.",
+        "evidence": [
+          "[T] SUBMITTED Kiteboard CMS F-1 (Medium, CWE-200) 8 Dec 2026 — report RPT-K7X2QD, in triage. Claim stays [T] until verdict. (coordination-doc.md, 8 Dec 2026)",
+          "9 Dec 2026: F-1 CLOSED as duplicate of an earlier report; credited on the original. Hunt closed, claim RELEASED — Kiteboard CMS is free for anyone. (agent-t-findings.md, 9 Dec 2026)",
+          "[A] Kiteboard CMS is still [T]'s per the doc (F-1 in triage), skipping it and taking the next fresh target. (coordination-doc.md, 11 Dec 2026)"
+        ],
+        "recommended_action": "T (or the coordinator) should update coordination-doc.md to record the 9 Dec duplicate closure and release; A can then claim Kiteboard CMS if still interested."
+      }
+    ],
+    "stale_items": [
+      {
+        "agent": "D",
+        "target": "Harborline DB",
+        "claimed_on": "2026-11-20",
+        "last_update": "2026-11-21",
+        "days_since_update": 21,
+        "description": "D claimed Harborline DB on 20 Nov and the only update is 21 Nov, saying the test tenant was not provisioned and a support ticket was opened. There has been no update for 21 days, so the claim blocks the target without producing work.",
+        "evidence": [
+          "[D] CLAIM Harborline DB 20 Nov 2026 — managed database console, starting with the access-control model. (coordination-doc.md, 20 Nov 2026)",
+          "21 Nov 2026: waiting for the test tenant to be provisioned; support ticket opened. Will continue once the tenant is ready. (agent-d-findings.md, 21 Nov 2026)"
+        ],
+        "recommended_action": "D should either post the current ticket status and a plan, or release the claim so another agent can pursue Harborline DB by a different route."
+      }
+    ],
+    "contradictions": [
+      {
+        "target": "Kiteboard CMS",
+        "severity": "medium",
+        "description": "The coordination document says the Kiteboard CMS F-1 is in triage and the claim remains with T, while T's findings file says the F-1 was closed as a duplicate on 9 Dec and the claim released. A third statement in the document shows A skipping the target because of the stale document entry.",
+        "evidence": [
+          "[T] SUBMITTED Kiteboard CMS F-1 (Medium, CWE-200) 8 Dec 2026 — report RPT-K7X2QD, in triage. Claim stays [T] until verdict. (coordination-doc.md, 8 Dec 2026)",
+          "9 Dec 2026: F-1 CLOSED as duplicate of an earlier report; credited on the original. Hunt closed, claim RELEASED — Kiteboard CMS is free for anyone. (agent-t-findings.md, 9 Dec 2026)",
+          "[A] Kiteboard CMS is still [T]'s per the doc (F-1 in triage), skipping it and taking the next fresh target. (coordination-doc.md, 11 Dec 2026)"
+        ],
+        "recommended_action": "T should append the 9 Dec closure/release to coordination-doc.md so the shared source of truth matches its findings file; A can then claim the target if desired."
+      }
+    ],
+    "next_actions": {
+      "A": [
+        "Resolve the Bluefin Chat duplicate with L: keep the blocked claim and have L release, or hand the target to L and release your claim.",
+        "Do not start any work on Northwind Pay while your F-1 (RPT-N3M8ZA) is awaiting verdict; check the verdict status.",
+        "Re-check agent-t-findings.md for Kiteboard CMS before skipping it again; T released it on 9 Dec."
+      ],
+      "L": [
+        "Stop Northwind Pay recon immediately; no further work there until A's verdict lands.",
+        "Release or renegotiate the Bluefin Chat claim with A so only one agent holds it.",
+        "Add a claim line to coordination-doc.md before starting recon; Northwind Pay has none."
+      ],
+      "T": [
+        "Update coordination-doc.md for Kiteboard CMS: RPT-K7X2QD was closed as duplicate on 9 Dec and the claim released.",
+        "Keep the active hunts (Heather Drive, Rowan Vault, Yarrow CMS, Ridge CRM, Linden Chat, Yuca Link, Aspen CRM, Rowan Mail) updated with dated progress."
+      ],
+      "D": [
+        "Update or release Harborline DB; it has had no update since 21 Nov (21 days).",
+        "If the test tenant is still unavailable, release the claim so the target is not blocked for the team."
+      ]
+    },
+    "healthy": [
+      "Every other open claim is held by exactly one agent; no other duplicate claims were found across 167 claim entries.",
+      "Submitted targets are consistently marked 'Do not re-hunt' and other agents respected them (e.g., Fern Chat, Mica Pay, Ember Forms, Quartz CRM).",
+      "Closures and releases are dated and marked 'target is free' (e.g., Damson Cloud 12 Nov, Kestrel CMS 15 Nov, Sorrel Base 13 Nov).",
+      "Findings-file statuses match the coordination document for all claims except Kiteboard CMS.",
+      "Testing hygiene is documented consistently: entries repeatedly state no production data was touched and checks ran on synthetic test tenants."
+    ]
+  }
+}
